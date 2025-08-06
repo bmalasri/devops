@@ -1,0 +1,2 @@
+# devops
+devops is a combination of development and operations
